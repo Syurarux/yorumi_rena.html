@@ -1,1 +1,0 @@
-# yorumi_rena.html
